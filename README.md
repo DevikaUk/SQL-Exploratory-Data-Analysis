@@ -68,8 +68,4 @@ Generated important business KPIs including:
 * Common Table Expressions (CTEs)
 * Data Profiling
 * Business Analytics
-* Aggregations
-* GROUP BY
-* Common Table Expressions (CTEs)
-* Data Profiling
-* Business Analytics
+
